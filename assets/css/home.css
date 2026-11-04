@@ -6,7 +6,6 @@
     #experience,
     #publications,
     #projects,
-    #awards,
     #talks {
         scroll-margin-top: 80px;
     }
@@ -499,6 +498,10 @@
             background: url("/images/alibaba-wordmark.png") center / contain no-repeat;
             opacity: 0.16;
             pointer-events: none;
+        }
+
+        .experience-container#internship .experience-card--quark::after {
+            background-image: url("/images/quark.svg");
         }
 
         .contact-item {

@@ -2,7 +2,7 @@
 permalink: /
 author_profile: true
 stylesheets:
-  - /assets/css/home.css?v=blue-avatar-theme
+  - /assets/css/home.css?v=internship-update-202611
 redirect_from:
   - /about/
   - /about.html
@@ -44,18 +44,17 @@ Internship Experience
 --------------
 <div class="experience-container" id="internship">
   <div class="experience-card">
-    <div class="experience-logo experience-logo--brand"><img src="images/alibaba.png" alt="Alibaba Group"></div>
+    <div class="experience-logo experience-logo--brand"><img src="/images/alibaba-wordmark.png" alt="Alibaba Group Holding Limited"></div>
     <div class="experience-info">
-      <strong>Alibaba Group · Qwen Business Unit · Medical Foundation Model</strong><br>
+      <strong>Alibaba Group Holding Limited</strong><br>
+      <em>Data Algorithm Intern · Nov. 2026 – Present</em>
+    </div>
+  </div>
+  <div class="experience-card experience-card--quark">
+    <div class="experience-logo experience-logo--brand"><img src="/images/quark.svg" alt="Quark"></div>
+    <div class="experience-info">
+      <strong>Quark Medical · Qwen C</strong><br>
       <em>Algorithm Intern · Hangzhou, China · May 2026 – Aug. 2026</em>
     </div>
   </div>
 </div>
-
-Honors and Awards
---------------
-<ul id="awards">
-  <li><em>2025</em> Meritorious Winner, Mathematical Contest in Modeling.</li>
-  <li><em>2024</em> Second Prize, National Biomedical Engineering Competition.</li>
-  <li><em>2024</em> First Prize, Shuwei Cup National Competition.</li>
-</ul>
