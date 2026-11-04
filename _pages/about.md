@@ -54,7 +54,7 @@ Internship Experience
     <div class="experience-logo experience-logo--brand"><img src="/images/quark.svg" alt="Quark"></div>
     <div class="experience-info">
       <strong>Qwen Business Unit · Quark Medical</strong><br>
-      <em>Algorithm Intern (Evaluation) · Hangzhou, China · May 2026 – Aug. 2026</em>
+      <em>EvaluationAlgorithm Intern · May 2026 – Aug. 2026</em>
     </div>
   </div>
 </div>
