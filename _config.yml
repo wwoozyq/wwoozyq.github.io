@@ -2,7 +2,7 @@ locale                   : "en-US"
 title                    : "Liming Wang"
 title_separator          : "-"
 name                     : "Liming Wang"
-description              : &description "Liming Wang — Multimodal LLMs and Intelligent Agents"
+description              : &description "Liming Wang — Synthetic Data Generation, LLM Training, and Training Data Evaluation"
 url                      : "https://wwoozyq.github.io"
 baseurl                  : ""
 repository               : "wwoozyq/wwoozyq.github.io"
@@ -14,6 +14,7 @@ author:
   bio              :
   location         : "Hangzhou, China"
   employer         : "Zhejiang University"
+  employer_url     : "https://www.zju.edu.cn/english/"
   uri              :
   email            : "3230104774@zju.edu.cn"
   phone            : "+86 19883218782"

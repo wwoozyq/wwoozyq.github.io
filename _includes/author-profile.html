@@ -22,16 +22,15 @@
   </div>
 
   <div class="author__urls-wrapper">
-    <button class="btn btn--inverse">Follow</button>
-    <ul class="author__urls social-icons">
+    <button type="button" class="btn btn--inverse" aria-expanded="false" aria-controls="author-links">Contact</button>
+    <ul id="author-links" class="author__urls social-icons">
       <!-- Font Awesome icons / Biographic information  -->
       {% if author.location %}
         {% assign location_query = author.location | url_encode %}
         <li class="author__desktop"><a href="https://www.google.com/maps/search/?api=1&query={{ location_query }}" target="_blank" rel="noopener"><i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i>{{ author.location }}</a></li>
       {% endif %}
       {% if author.employer %}
-        {% assign employer_query = author.employer | url_encode %}
-        <li class="author__desktop author__contact"><a href="https://www.google.com/search?q={{ employer_query }}" target="_blank" rel="noopener"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>{{ author.employer }}</a></li>
+        <li class="author__desktop author__contact"><a href="{{ author.employer_url }}" target="_blank" rel="noopener"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>{{ author.employer }}</a></li>
       {% endif %}
       {% if author.uri %}
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
@@ -90,7 +89,7 @@
         <li><a href="https://dribbble.com/{{ author.dribbble }}"><i class="fab fa-fw fa-dribbble icon-pad-right" aria-hidden="true"></i>Dribbble</a></li>
       {% endif %}      
       {% if author.github %}
-        <li class="contact-item contact-item--link"><a href="https://github.com/{{ author.github }}" class="contact-trigger" data-contact-value="https://github.com/{{ author.github }}" data-contact-type="link"><i class="fab fa-fw fa-github icon-pad-right" aria-hidden="true"></i>Github</a>
+        <li class="contact-item contact-item--link"><a href="https://github.com/{{ author.github }}" class="contact-trigger" data-contact-value="https://github.com/{{ author.github }}" data-contact-type="link"><i class="fab fa-fw fa-github icon-pad-right" aria-hidden="true"></i>GitHub</a>
           <div class="contact-popover" role="dialog" aria-label="GitHub actions" hidden>
             <div class="contact-popover__value">https://github.com/{{ author.github }}</div>
             <div class="contact-popover__actions"><button type="button" data-copy-contact><i class="fas fa-copy" aria-hidden="true"></i> Copy</button><a href="https://github.com/{{ author.github }}" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Open</a></div>

@@ -1,7 +1,3 @@
-﻿@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Fredericka+the+Great&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Homemade+Apple&display=swap');
-
 #news,
     #experience,
     #publications,
@@ -37,46 +33,7 @@
       font-weight: 400;
       color: #ca6f6f;
     }
-  
-    .experience-card {
-        display: flex;
-        align-items: center;
-        background: #f9f9f9;
-        border-radius: 12px;
-        padding: 16px;
-        margin-bottom: 0px;
-        box-shadow: 0 4px 8px rgba(0,0,0,0.05);
-        transition: transform 0.3s, box-shadow 0.3s;
-    }
-    .experience-card:hover {
-       
-        box-shadow: 0 8px 16px rgba(0,0,0,0.1);
-    }
-    .experience-logo {
-        width: 60px;
-        height: 60px;
-        margin-right: 20px;
-        border-radius: 8px;
-        object-fit: contain;
-    }
-    .experience-info {
-        font-family: "Segoe UI", sans-serif;
-    }
-    .experience-info strong {
-        font-size: 1.1em;
-    }
-    .experience-info a {
-        text-decoration: none;
-        color: #ca6f6f;
-    }
-    .experience-container {
-        display: flex;
-        flex-direction: column; /* Stack cards vertically. */
-        gap: 20px; /* Keep spacing between cards. */
-    }
-    .experience-card {
-        box-sizing: border-box;
-    }
+
     .publication-card {
         display: flex;
         align-items: center;
@@ -350,580 +307,318 @@
             margin-bottom: 4px;
         }
     }
-        body {
-            background-color:	 #FFFFFF;
-            font-family: 'Arial Rounded MT Bold', 'Verdana', sans-serif;
-            font-size: 15px;
-        }
-        .main-heading {
-            font-family: 'Permanent Marker', cursive;
-            text-align: center;
-            color: #ca6f6f;
-        }
-        div.markdown-body a,a {
-            text-decoration: none !important;
-            color: #ca6f6f;
-            transition: all 0.3s ease;
-        }
-        div.markdown-body a:hover, a:hover {
-            color: #c71585;
-            text-decoration: underline;
-        }
 
-        /* Personal palette: cool white, academic blue, navy, and gold. */
-        body {
-            background-color: #eef2f7;
-            color: #111827;
-            position: relative;
-        }
-
-        /* A quiet ZJU watermark gives the page a stronger academic identity. */
-        body::before {
-            content: "";
-            position: fixed;
-            z-index: 0;
-            top: 8rem;
-            right: 3vw;
-            width: min(34vw, 420px);
-            height: min(34vw, 420px);
-            background: url("/images/zju.png") center / contain no-repeat;
-            opacity: 0.045;
-            pointer-events: none;
-        }
-
-        .main-heading {
-            font-family: Arial, Helvetica, sans-serif;
-            text-align: left;
-            color: #003366;
-            letter-spacing: -0.02em;
-        }
-
-        .news-box { background: #f1f5f9; }
-        .news-date,
-        .experience-info a,
-        .main-heading,
-        div.markdown-body a,
-        a { color: #0056b3; }
-
-        div.markdown-body a:hover,
-        a:hover { color: #003366; }
-
-        .experience-card,
-        .publication-card,
-        .project-card {
-            background: #ffffff;
-            border-color: #d7e0ea;
-            box-shadow: 0 10px 24px rgba(15, 35, 60, 0.10);
-        }
-
-        .pub-button.active { background-color: #0056b3; border-color: #0056b3; }
-        .publication-card.featured { border-color: #fdb813; background: #fffaf0; }
-
-        .template-note {
-            display: block;
-            margin: 16px 0 22px;
-            padding: 10px 14px;
-            border-left: 3px solid #fdb813;
-            background: #fffaf0;
-            color: #475569;
-            font-size: 0.92em;
-        }
-
-        .muted-note { color: #64748b; font-size: 0.92em; }
-
-        .experience-logo--placeholder {
-            display: grid;
-            place-items: center;
-            background: #003366;
-            color: #ffffff;
-            font-size: 0.72rem;
-            font-weight: 700;
-            letter-spacing: 0.08em;
-        }
-
-        .experience-logo--brand {
-            display: grid;
-            place-items: center;
-            background: #ff6a00;
-            overflow: hidden;
-        }
-
-        .experience-logo--brand img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .experience-container#education .experience-card {
-            position: relative;
-            overflow: hidden;
-            padding-right: 220px;
-        }
-
-        .experience-container#education .experience-logo--placeholder {
-            display: none;
-        }
-
-        .experience-container#education .experience-card::after {
-            content: "";
-            position: absolute;
-            right: 18px;
-            top: 50%;
-            width: 180px;
-            height: 180px;
-            transform: translateY(-50%);
-            background: url("/images/zju.png") center / contain no-repeat;
-            opacity: 0.14;
-            pointer-events: none;
-        }
-
-        .experience-container#internship .experience-card {
-            position: relative;
-            overflow: hidden;
-            padding-right: 220px;
-        }
-
-        .experience-container#internship .experience-logo--brand {
-            display: none;
-        }
-
-        .experience-container#internship .experience-card::after {
-            content: "";
-            position: absolute;
-            right: 18px;
-            top: 50%;
-            width: 180px;
-            height: 180px;
-            transform: translateY(-50%);
-            background: url("/images/alibaba-wordmark.png") center / contain no-repeat;
-            opacity: 0.16;
-            pointer-events: none;
-        }
-
-        .experience-container#internship .experience-card--quark::after {
-            background-image: url("/images/quark.svg");
-        }
-
-        .contact-item {
-            position: relative;
-        }
-
-        .author__urls.social-icons {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px 0;
-        }
-
-        .author__urls.social-icons > li {
-            flex: 0 0 50%;
-            min-width: 0;
-        }
-
-        .author__urls.social-icons > li.author__desktop {
-            flex-basis: 100%;
-        }
-
-        .author__avatar {
-            display: grid;
-            place-items: center;
-        }
-
-        .author__avatar img[src$="/images/"] {
-            display: none;
-        }
-
-        .author__avatar::before {
-            content: "LW";
-            display: grid;
-            place-items: center;
-            width: 132px;
-            height: 132px;
-            border: 4px solid rgba(0, 86, 179, 0.18);
-            border-radius: 50%;
-            background: #ffffff;
-            color: #0056b3;
-            font-size: 2.3rem;
-            font-weight: 700;
-            letter-spacing: 0.06em;
-        }
-
-        .author__avatar::before {
-            display: none;
-        }
-
-        .contact-popover {
-            position: absolute;
-            z-index: 20;
-            left: 0;
-            bottom: calc(100% + 14px);
-            transform: none;
-            width: 280px;
-            padding: 14px 16px 13px;
-            border: 1px solid #edf1f6;
-            border-radius: 15px;
-            background: #ffffff;
-            box-shadow: 0 16px 34px rgba(15, 35, 60, 0.20);
-        }
-
-        .contact-popover::after {
-            content: "";
-            position: absolute;
-            left: 70px;
-            bottom: -12px;
-            width: 22px;
-            height: 22px;
-            transform: translateX(-50%) rotate(45deg);
-            border-right: 1px solid #edf1f6;
-            border-bottom: 1px solid #edf1f6;
-            background: #ffffff;
-        }
-
-        .contact-popover__value {
-            overflow-wrap: anywhere;
-            color: #334155;
-            font-size: 0.95rem;
-            line-height: 1.4;
-        }
-
-        .contact-popover__actions {
-            display: flex;
-            gap: 16px;
-            margin-top: 10px;
-            padding-top: 9px;
-            border-top: 1px solid #e2e8f0;
-        }
-
-        .contact-popover__actions button,
-        .contact-popover__actions a {
-            padding: 0;
-            border: 0;
-            background: none;
-            color: #0056b3;
-            font: inherit;
-            font-size: 0.92rem;
-            cursor: pointer;
-        }
-
-        .contact-popover__actions i {
-            margin-right: 4px;
-        }
-
-        .research-interests {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin: 18px 0 28px;
-        }
-
-        .research-interests span {
-            padding: 7px 12px;
-            border: 1px solid rgba(0, 86, 179, 0.45);
-            border-radius: 999px;
-            color: #0056b3;
-            background: rgba(255, 255, 255, 0.78);
-            font-size: 0.9em;
-        }
-
-        @media (max-width: 600px) {
-            body::before {
-                top: 5rem;
-                right: -8rem;
-                width: 18rem;
-                height: 18rem;
-            }
-
-            .experience-container#education .experience-card {
-                padding-right: 100px;
-            }
-
-            .experience-container#education .experience-card::after {
-                right: 10px;
-                width: 84px;
-                height: 84px;
-            }
-
-            .experience-container#internship .experience-card {
-                padding-right: 100px;
-            }
-
-            .experience-container#internship .experience-card::after {
-                right: 10px;
-                width: 84px;
-                height: 84px;
-            }
-
-            .author__avatar::before {
-                width: 108px;
-                height: 108px;
-                font-size: 1.9rem;
-            }
-
-            .contact-popover {
-                left: 0;
-                transform: none;
-                width: min(300px, calc(100vw - 48px));
-            }
-
-            .contact-popover::after {
-                left: 30px;
-            }
-        }
-
-        .venue-label { color: #0056b3; }
-
-        /* Selen-style palette: white canvas, neutral cards, restrained blue links. */
-        body {
-            background-color: #ffffff;
-            color: #2f3540;
-        }
-
-        body::before {
-            opacity: 0.028;
-        }
-
-        .main-heading,
-        h1, h2, h3, h4, strong {
-            color: #20242b;
-        }
-
-        .page__content p strong {
-            color: var(--avatar-accent);
-        }
-
-        .news-box {
-            background: #fafafa;
-            border: 1px solid #eeeeee;
-        }
-
-        .experience-card,
-        .publication-card,
-        .project-card {
-            background: #ffffff;
-            border: 1px solid #e8e8e8;
-            box-shadow: 0 5px 18px rgba(30, 41, 59, 0.06);
-        }
-
-        .experience-card:hover,
-        .publication-card:hover,
-        .project-card:hover {
-            box-shadow: 0 8px 24px rgba(30, 41, 59, 0.09);
-        }
-
-        .news-date,
-        .experience-info a,
-        .main-heading,
-        div.markdown-body a,
-        a {
-            color: #1769aa;
-        }
-
-        div.markdown-body a:hover,
-        a:hover {
-            color: #0b4f82;
-        }
-
-        .author__avatar::before {
-            border-color: #e5e7eb;
-            color: #4b5563;
-            background: #ffffff;
-        }
-
-        .contact-popover {
-            border-color: #e8e8e8;
-            box-shadow: 0 14px 28px rgba(30, 41, 59, 0.14);
-        }
-
-        .contact-popover::after {
-            border-color: #e8e8e8;
-            background: #ffffff;
-        }
-
-        /* Final canvas treatment: no large watermark and no gray page wash. */
-        html,
-        body,
-        #main,
-        .page,
-        .page__inner-wrap,
-        .page__content {
-            background: #ffffff !important;
-        }
-
-        body::before {
-            display: none !important;
-        }
-
-        /* Compact, card-free personal profile block. */
-        .sidebar .author__avatar::before {
-            width: 104px;
-            height: 104px;
-            border-width: 3px;
-            font-size: 1.85rem;
-        }
-
-        .sidebar .author__avatar img {
-            max-width: 140px;
-            padding: 4px;
-        }
-
-        .sidebar .author__content {
-            padding-top: 0;
-        }
-
-        .sidebar .author__name {
-            margin-top: 8px;
-            margin-bottom: 6px;
-            font-size: 1.15rem;
-        }
-
-        .sidebar .author__bio {
-            margin-top: 0;
-            margin-bottom: 12px;
-            color: #5f6368;
-            font-size: 0.88rem;
-            line-height: 1.45;
-        }
-
-        .sidebar .author__urls.social-icons {
-            margin-top: 4px;
-        }
-
-        /* Keep education and internship entries compact like a CV timeline. */
-        .experience-container {
-            gap: 12px;
-        }
-
-        .experience-container#education .experience-card,
-        .experience-container#internship .experience-card {
-            min-height: 76px;
-            padding-top: 12px;
-            padding-bottom: 12px;
-            padding-right: 150px;
-            border-radius: 10px;
-            box-shadow: 0 3px 12px rgba(30, 41, 59, 0.05);
-        }
-
-        .experience-container#education .experience-card::after,
-        .experience-container#internship .experience-card::after {
-            right: 16px;
-            width: 120px;
-            height: 120px;
-        }
-
-        .experience-info strong {
-            font-size: 1.02em;
-        }
-
-        /* Match the reference sidebar: one calm vertical contact list. */
-        .sidebar .author__urls.social-icons {
-            display: block;
-            margin-top: 14px;
-        }
-
-        .sidebar .author__urls.social-icons > li,
-        .sidebar .author__urls.social-icons > li.author__desktop {
-            display: block;
-            width: 100%;
-            margin-bottom: 10px;
-        }
-
-        .sidebar .author__urls.social-icons > li:last-child {
-            margin-bottom: 0;
-        }
-
-        .sidebar .contact-popover {
-            box-sizing: border-box;
-            width: max-content !important;
-            min-width: 180px;
-            max-width: calc(100vw - 48px) !important;
-            left: 0 !important;
-            right: auto !important;
-            overflow: visible;
-            padding: 8px 10px 7px;
-            border-radius: 10px;
-            bottom: calc(100% + 6px);
-        }
-
-        .sidebar .author__urls i {
-            color: #0056b3 !important;
-        }
-
-        .sidebar .contact-popover__value {
-            font-size: 0.76rem;
-            line-height: 1.25;
-            white-space: normal;
-            overflow-wrap: anywhere;
-        }
-
-        .sidebar .contact-item--link .contact-popover {
-            max-width: min(300px, calc(100vw - 48px)) !important;
-        }
-
-        .sidebar .contact-popover__actions {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            white-space: nowrap;
-            margin-top: 5px;
-            padding-top: 5px;
-        }
-
-        .sidebar .contact-popover__actions button,
-        .sidebar .contact-popover__actions a {
-            display: inline-flex !important;
-            align-items: center;
-            font-size: 0.74rem;
-        }
-
-        @media (max-width: 600px) {
-            .experience-container#education .experience-card,
-            .experience-container#internship .experience-card {
-                padding-right: 86px;
-            }
-
-            .experience-container#education .experience-card::after,
-            .experience-container#internship .experience-card::after {
-                right: 10px;
-                width: 72px;
-                height: 72px;
-            }
-        }
-
-        /* Avatar-inspired accent: clear sky blue with a deeper navy hover state. */
-        :root {
-            --avatar-accent: #4b83c4;
-            --avatar-accent-dark: #2f6098;
-        }
-
-        .news-date,
-        .experience-info a,
-        div.markdown-body a,
-        .venue-label,
-        a {
-            color: var(--avatar-accent);
-        }
-
-        div.markdown-body a:hover,
-        a:hover {
-            color: var(--avatar-accent-dark);
-        }
-
-        .main-heading,
-        h1, h2, h3, h4, strong {
-            color: #20242b;
-        }
-
-        .pub-button.active {
-            background-color: var(--avatar-accent);
-            border-color: var(--avatar-accent);
-        }
-
-        .research-interests span {
-            border-color: rgba(75, 131, 196, 0.48);
-            color: var(--avatar-accent);
-        }
-
-        .sidebar .author__urls i,
-        .sidebar .contact-popover__actions button,
-        .sidebar .contact-popover__actions a {
-            color: var(--avatar-accent) !important;
-        }
+/* Homepage */
+:root {
+  --ink: #182b42;
+  --accent: #2767a8;
+  --rule: #dfe7ef;
+  --muted: #53677b;
+  --text-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+  font: 16px/1.6 var(--text-font);
+  color: #35475b;
+  padding: 70px 0 0;
+}
+
+.masthead__inner-wrap, #main, .page__footer footer {
+  max-width: 1160px;
+  padding-inline: clamp(20px, 4vw, 40px);
+  margin-inline: auto;
+}
+
+.masthead { border-color: var(--rule); }
+.masthead__inner-wrap { padding-block: 0; }
+.home-nav .visible-links {
+  display: flex;
+  align-items: center;
+  height: 69px;
+  gap: 32px;
+}
+
+.home-nav a {
+  display: block;
+  color: var(--muted);
+  font: 500 15px/44px var(--text-font);
+}
+
+.home-nav .masthead__menu-item--lg {
+  margin-right: auto;
+  padding: 0;
+}
+
+.home-nav .masthead__menu-item--lg a {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.home-nav a:hover, .sidebar .author__urls a:hover { color: var(--accent); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+#main { margin-top: 42px; }
+#main::after, .sidebar::after { display: none; }
+#main .page { width: 100%; padding: 0; float: none; }
+.page__content h1, .page__content h2, .sidebar .author__name {
+  color: var(--ink);
+  font-family: var(--text-font);
+  letter-spacing: -0.025em;
+}
+
+.main-heading { font-size: 30px; margin: 0 0 16px; }
+.page__content p { margin-bottom: 14px; text-wrap: pretty; }
+.main-heading + p { text-wrap: balance; }
+.page__content p strong { font-weight: 600; color: var(--ink); }
+.page__content a {
+  color: var(--accent);
+  font-weight: 550;
+  text-decoration-color: #b5d0eb;
+  text-underline-offset: 3px;
+}
+.page__content a:hover { text-decoration-color: currentColor; }
+.page__content h2 {
+  margin: 32px 0 14px;
+  padding: 0;
+  border: 0;
+  font-size: 21px;
+}
+.page__content [id] { scroll-margin-top: 90px; }
+.page__content h2::after {
+  content: "";
+  display: inline-block;
+  height: 3px;
+  width: 24px;
+  margin: 0 0 4px 12px;
+  background: #89b7e6;
+  border-radius: 2px;
+}
+
+/* Profile and contact actions */
+.sidebar { z-index: 5; }
+.sidebar .author__avatar img {
+  display: block;
+  width: 140px;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  padding: 4px;
+}
+
+.sidebar .author__name { margin: 14px 0 12px; font-size: 22px; }
+.sidebar .author__urls li { font: 14px/1.4 var(--text-font); margin: 0; }
+.sidebar .author__urls li > a {
+  font-size: inherit;
+  min-height: 38px;
+  margin: 0;
+  grid-template-columns: 18px 1fr;
+  gap: 10px;
+}
+.sidebar .author__urls li > a > i { width: 18px; font-size: 15px; color: var(--accent); }
+.contact-item { position: relative; }
+.contact-popover {
+  position: absolute;
+  z-index: 2;
+  bottom: 100%;
+  width: max-content;
+  max-width: min(300px, calc(100vw - 64px));
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  padding: 12px 14px 5px;
+  box-shadow: 0 8px 24px rgb(27 52 77 / 15%);
+}
+.contact-popover__value {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  user-select: all;
+  margin-bottom: 8px;
+}
+.contact-popover__actions { display: flex; gap: 18px; border-top: 1px solid var(--rule); }
+.contact-popover__actions button, .sidebar .contact-popover__actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent);
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  border: 0;
+  min-height: 40px;
+  cursor: pointer;
+}
+
+/* Education, research, and work */
+.experience-container { display: grid; gap: 12px; }
+.experience-card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: 76px;
+  padding: 12px 150px 12px 16px;
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgb(30 41 59 / 5%);
+}
+.experience-logo {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  opacity: 0.16;
+  pointer-events: none;
+}
+.education-list .experience-logo { opacity: 0.14; }
+.experience-info {
+  font: 15px/1.5 "Segoe UI", Arial, sans-serif;
+  color: #2f3540;
+  text-wrap: pretty;
+}
+.experience-info strong { display: block; font-size: 1.02em; color: #20242b; }
+.experience-date { white-space: nowrap; }
+.education-list .experience-date { display: block; }
+#internship-experience .experience-date::before { content: " · "; }
+.experience-info .experience-description {
+  margin: 7px 0 0;
+  color: #425468;
+}
+.research-interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.page__content .research-interests li {
+  background: #f1f7fe;
+  border: 1px solid #d9e9f9;
+  border-radius: 20px;
+  color: #275e94;
+  margin: 0;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.page__footer {
+  position: static;
+  margin-top: 44px;
+  border-color: var(--rule);
+  color: var(--muted);
+  font-size: 13px;
+}
+.page__footer footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  margin-top: 0;
+  padding-block: 22px;
+}
+.page__footer-follow li, .page__footer-copyright {
+  font: inherit;
+  text-transform: none;
+}
+.page__footer-follow li:first-child { display: none; }
+.page__footer-follow a { padding: 0; font-weight: 400; }
+.page__footer-follow li + li::before { content: none; }
+.page__footer-follow ul { display: flex; gap: 20px; }
+.page__footer-copyright { margin-left: auto; }
+
+@media (min-width: 57.8125em) {
+  #main { display: grid; grid-template-columns: 202px minmax(0, 1fr); gap: clamp(28px, 4vw, 60px); }
+  .sidebar.sticky {
+    width: 100%;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    position: sticky;
+    top: 104px;
+    align-self: start;
+    overflow: visible;
+  }
+  .sidebar .author__urls .author__desktop { display: block; }
+}
+@media not all and (min-width: 57.8125em) {
+  #main { margin-top: 26px; }
+  .sidebar { margin: 0 0 20px; }
+  .sidebar > div { display: flex; align-items: center; gap: 14px; }
+  .sidebar .author__avatar, .sidebar .author__avatar img { width: 64px; }
+  .sidebar .author__content { padding: 0; }
+  .sidebar .author__name { margin: 0; }
+  .author__urls-wrapper { margin-left: auto; }
+  .author__urls-wrapper > .btn {
+    padding: 9px 14px;
+    background: #f1f7fe;
+    color: var(--accent) !important;
+    border: 1px solid #c8dff6 !important;
+    font: 600 14px/20px var(--text-font);
+    border-radius: 9px;
+  }
+  .author__urls-wrapper > .btn[aria-expanded="true"] { background: #deedfe; }
+  .sidebar .author__urls {
+    min-width: 175px;
+    top: 100%;
+    margin-top: 10px;
+    border-radius: 10px;
+    border-color: var(--rule);
+    box-shadow: 0 8px 24px rgb(27 52 77 / 14%);
+  }
+  .sidebar .author__urls::before, .sidebar .author__urls::after { display: none; }
+  .sidebar .author__urls li > a { min-height: 44px; }
+  .contact-popover {
+    position: static;
+    width: auto;
+    box-shadow: none;
+    background: #f5f9fd;
+    padding: 10px 10px 2px;
+  }
+  .sidebar .author__urls { width: min(260px, calc(100vw - 40px)); }
+  .contact-popover__actions { justify-content: space-between; }
+  .sidebar .contact-popover__actions a, .contact-popover__actions button { min-height: 44px; }
+  .main-heading {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .page__footer-copyright { width: 100%; }
+}
+@media (max-width: 700px) {
+  body { padding-top: 56px; }
+  .masthead { height: 56px; }
+  .home-nav .visible-links { height: 55px; justify-content: space-between; gap: 8px; }
+  .home-nav .masthead__menu-item--lg { display: none; }
+  .experience-card { padding-right: 88px; }
+  .experience-logo { right: 10px; width: 72px; height: 72px; }
+  #internship-experience .experience-date { display: block; }
+  #internship-experience .experience-date::before { content: none; }
+  #internship-experience .experience-card { padding-right: 16px; }
+  #internship-experience .experience-logo { top: 44px; }
+  #internship-experience .experience-info > strong,
+  #internship-experience .experience-info > em { display: block; padding-right: 72px; }
+  .experience-info { font-size: 14px; }
+  .experience-info strong { font-size: 15px; }
+  .page__content h2 { font-size: 20px; margin: 26px 0 12px; }
+  .page__content .research-interests li { padding: 6px 10px; font-size: 13px; }
+}
+@media (max-width: 360px) {
+  .sidebar > div { gap: 10px; }
+  .sidebar .author__avatar, .sidebar .author__avatar img { width: 48px; }
+  .sidebar .author__name { font-size: 19px; }
+  .experience-card { padding: 12px 70px 12px 12px; }
+  .experience-logo { width: 54px; height: 54px; }
+  #internship-experience .experience-info > strong,
+  #internship-experience .experience-info > em { padding-right: 54px; }
+}
