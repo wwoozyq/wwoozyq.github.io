@@ -1,68 +1,80 @@
-<script src="{{ base_path }}/assets/js/main.min.js"></script>
+{% unless page.url == "/" %}
+<script src="{{ base_path }}/assets/js/main.min.js?v=20261221"></script>
+{% endunless %}
 <script>
 (function() {
-  function closeAll() {
-    document.querySelectorAll('.author__urls-wrapper.is-open').forEach(function(wrapper) {
-      wrapper.classList.remove('is-open');
+  document.querySelectorAll('.author__urls-wrapper').forEach(function(wrapper) {
+    const menu = wrapper.querySelector('[aria-controls="author-links"]');
+    if (!menu) return;
+
+    function closeActions() {
+      wrapper.querySelectorAll('.contact-trigger').forEach(function(link) {
+        link.setAttribute('aria-expanded', 'false');
+        link.nextElementSibling.hidden = true;
+      });
+    }
+
+    function setMenu(open) {
+      closeActions();
+      wrapper.classList.toggle('is-open', open);
+      menu.setAttribute('aria-expanded', String(open));
+    }
+
+    menu.addEventListener('click', function() {
+      setMenu(!wrapper.classList.contains('is-open'));
     });
-  }
 
-  function closeContactPopovers() {
-    document.querySelectorAll('.contact-popover').forEach(function(popover) {
-      popover.hidden = true;
-    });
-  }
-
-  function init() {
-    document.querySelectorAll('.author__urls-wrapper').forEach(function(wrapper) {
-      var button = wrapper.querySelector('button');
-      var list = wrapper.querySelector('.author__urls');
-      if (!button || !list) return;
-
-      button.addEventListener('click', function(event) {
+    wrapper.querySelectorAll('.contact-trigger').forEach(function(link) {
+      link.setAttribute('aria-expanded', 'false');
+      link.addEventListener('click', function(event) {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
-        event.stopPropagation();
-        wrapper.classList.toggle('is-open');
-      });
-
-      wrapper.querySelectorAll('.contact-trigger').forEach(function(trigger) {
-        trigger.addEventListener('click', function(event) {
-          event.preventDefault();
-          event.stopPropagation();
-          var popover = trigger.parentElement.querySelector('.contact-popover');
-          var wasHidden = popover.hidden;
-          closeContactPopovers();
-          popover.hidden = !wasHidden;
-        });
-      });
-
-      wrapper.querySelectorAll('[data-copy-contact]').forEach(function(copyButton) {
-        copyButton.addEventListener('click', function(event) {
-          event.preventDefault();
-          var value = copyButton.closest('.contact-popover').querySelector('.contact-popover__value').textContent.trim();
-          navigator.clipboard.writeText(value).then(function() {
-            copyButton.textContent = 'Copied';
-            window.setTimeout(function() { copyButton.textContent = 'Copy'; }, 1200);
-          });
-        });
+        const panel = link.nextElementSibling;
+        const open = panel.hidden;
+        closeActions();
+        panel.hidden = !open;
+        link.setAttribute('aria-expanded', String(open));
       });
     });
 
-    document.addEventListener('click', function() {
-      closeAll();
-      closeContactPopovers();
+    wrapper.querySelectorAll('[data-copy-contact]').forEach(function(button) {
+      const label = button.lastChild;
+      const original = label.textContent;
+      let timer;
+      button.setAttribute('aria-live', 'polite');
+      button.addEventListener('click', async function() {
+        const value = button.closest('.contact-popover').querySelector('.contact-popover__value');
+        try {
+          await navigator.clipboard.writeText(value.textContent.trim());
+          label.textContent = ' Copied';
+        } catch (error) {
+          const selection = window.getSelection();
+          selection.selectAllChildren(value);
+          label.textContent = ' Select & copy';
+        }
+        clearTimeout(timer);
+        timer = setTimeout(function() { label.textContent = original; }, 1600);
+      });
     });
 
+    document.addEventListener('click', function(event) {
+      if (!wrapper.contains(event.target)) setMenu(false);
+    });
     document.addEventListener('keydown', function(event) {
-      if (event.key === 'Escape') closeAll();
+      if (event.key !== 'Escape') return;
+      const active = wrapper.querySelector('.contact-trigger[aria-expanded="true"]');
+      if (active) {
+        closeActions();
+        active.focus();
+      } else if (wrapper.classList.contains('is-open')) {
+        setMenu(false);
+        menu.focus();
+      }
     });
-  }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else {
-    init();
-  }
+    window.matchMedia('(min-width: 57.8125em)').addEventListener('change', function() {
+      setMenu(false);
+    });
+  });
 })();
 </script>
 
